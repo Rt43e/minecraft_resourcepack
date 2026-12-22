@@ -1,0 +1,8 @@
+"name" = "Atmospherics Ocean"
+"filename" = "atmospherics-ocean-1.0B.jar"
+"side" = "both"
+
+["download"]
+"url" = "https://github.com/Rt43e/minecraft_resourcepack/releases/download/v1.0/atmospherics-ocean-1.0B.jar"
+"hash-format" = "sha512"
+"hash" = "6e69498ed99ea01a33e653c2cdbfcc3f587b3190a1daf6068a684fbab76560c09cd79df87c44f61e457525881658961db849bb46b9385beb783802ebf280bc22"
