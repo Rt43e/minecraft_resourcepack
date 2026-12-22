@@ -1107,7 +1107,7 @@ metafile = true
 
 [[files]]
 file = "mods/atmospherics-ocean.pw.toml"
-hash = "7024037a89875c9bceaea9ab3766c43a5ef29f6f2634c2b7c9a69e288f7e0699"
+hash = "5ae2fead60bef3345be2af967d135db138150997462a8410882d4bb4d26c0609"
 metafile = true
 
 [[files]]
@@ -1593,11 +1593,6 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "382d74a3754a2fcca8fd07d54db04f8e03b807bd0a4856bfdf125075cfd3143a"
-metafile = true
-
-[[files]]
-file = "mods/journeymap.pw.toml"
-hash = "78a22da5557d4c4ac2400090a4512c1e6dc9123a55c3ca6bda34e152f2e87bab"
 metafile = true
 
 [[files]]
