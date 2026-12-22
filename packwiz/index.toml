@@ -1212,7 +1212,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "1275395de8cd0be278fefbb7cfe21a6a645a9738e30fcfac30455e64955fdbb0"
+hash = "d19f17aae43fc36154e83feeb99be5e3d6ad8ea052b1ad1267deda9cc32a6e51"
 metafile = true
 
 [[files]]
@@ -1383,6 +1383,11 @@ metafile = true
 [[files]]
 file = "mods/diegesis-api.pw.toml"
 hash = "b69c8da611efe31f0718d599c23a66b1963980a0bd66d4db573733d76f4066f0"
+metafile = true
+
+[[files]]
+file = "mods/diorama-map.pw.toml"
+hash = "7c16267f309de77a3706e1d2724caccb5eadacb20831435ebebb6b6e7311c8b0"
 metafile = true
 
 [[files]]
