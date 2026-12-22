@@ -1107,7 +1107,7 @@ metafile = true
 
 [[files]]
 file = "mods/atmospherics-ocean.pw.toml"
-hash = "d394f62bc9799245074d71f43cf75edad5f337077a6dba0d21d48ab553c19c4b"
+hash = "7024037a89875c9bceaea9ab3766c43a5ef29f6f2634c2b7c9a69e288f7e0699"
 metafile = true
 
 [[files]]
@@ -1197,7 +1197,7 @@ metafile = true
 
 [[files]]
 file = "mods/coasters-engineered.pw.toml"
-hash = "9008b498107465c4c17f756a4397cf346e7ce551d1dea2df6456133e2abcc039"
+hash = "14082d4f1056267be404ca0705ace6fff2f544d822bee41910a6ef41509f61dc"
 metafile = true
 
 [[files]]
@@ -1292,7 +1292,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-coasters-simulated.pw.toml"
-hash = "17cef229b5733e3c9ce3401a40c10460ae8573fd563d115e947ba2298095b151"
+hash = "68df95aa5541eae2a72ee1273b632b535971161debe639f008efa3a2301de1bd"
 metafile = true
 
 [[files]]
