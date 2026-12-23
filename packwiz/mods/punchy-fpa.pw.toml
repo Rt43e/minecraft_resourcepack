@@ -1,14 +1,14 @@
 "name" = "Punchy!"
-"filename" = "punchy-3.2a-neoforge-1.21.1.jar"
+"filename" = "punchy-3.2c-neoforge-1.21.1.jar"
 "side" = "client"
 
 ["download"]
-"url" = "https://cdn.modrinth.com/data/8aoMKplv/versions/Rl9eFcP6/punchy-3.2a-neoforge-1.21.1.jar"
+"url" = "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar"
 "hash-format" = "sha512"
-"hash" = "031ffb5f12ef2fb5307496ab35b432d4b3106b812d6ef4fe3a6b5eecdc727a216752362cf742f080cbb08b1e75d9570abd41783ff4a62429abb7e820ba599033"
+"hash" = "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e"
 
 ["update"]
 
 ["update"."modrinth"]
 "mod-id" = "8aoMKplv"
-"version" = "Rl9eFcP6"
+"version" = "UdhuOSin"

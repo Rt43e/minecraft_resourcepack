@@ -1376,11 +1376,6 @@ hash = "365161953fcd3f34355bdaf41c9cae75b0e635abfd487baafbd3c49cd13fb14a"
 metafile = true
 
 [[files]]
-file = "mods/detail-armor-bar-reconstructed.pw.toml"
-hash = "7fe20305296f29acb2aa9ee78b7031aa65e42eb0d6a082bc9c83ba21739b9da0"
-metafile = true
-
-[[files]]
 file = "mods/diegesis-api.pw.toml"
 hash = "b69c8da611efe31f0718d599c23a66b1963980a0bd66d4db573733d76f4066f0"
 metafile = true
@@ -1452,7 +1447,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "b4d197e571069ca1224b2539a7c6ad2e5a8a812224ea84b996c3004bd5d4e34d"
+hash = "61ccfc49a0d29f7855d713392bfcba87586d27e3c847be175fbdc142b4a1473f"
 metafile = true
 
 [[files]]
@@ -1462,7 +1457,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "9a7f997cbd34af7616c73da0e89edbeb683dac9efba79089dcc1874ce38f92b0"
+hash = "815ff69c49a5be16a1b900cb392793140d7ebd4d32d1ab075a1123c54e812ffa"
 metafile = true
 
 [[files]]
@@ -1578,11 +1573,6 @@ metafile = true
 [[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "b631186f87c45a08f213d356820a3756f388f1a5e2238a5a76cef7ffe38ee13b"
-metafile = true
-
-[[files]]
-file = "mods/iris-veil-compat.pw.toml"
-hash = "9764a803f3cd9eff4c9627726bc04f965e9215a776e198421971ee7bf1191df1"
 metafile = true
 
 [[files]]
@@ -1792,12 +1782,12 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "969addf2fb9e0f19309debe4f795b538b3ac42040bb3d1b2b3de97332614b216"
+hash = "ff755da70c7ac597585529bd45ede73668f944e9576f3e66aec057aaa70eb6fd"
 metafile = true
 
 [[files]]
 file = "mods/punchymoves.pw.toml"
-hash = "118a87cdc6b9b397c4765e9aee98a328718de3785241c79fcaab9d5d9aa8b122"
+hash = "99b1ad8b4d2123a8a1cedb598c7bad453a168ad7c2daf286e759a1f70d51ae87"
 metafile = true
 
 [[files]]
