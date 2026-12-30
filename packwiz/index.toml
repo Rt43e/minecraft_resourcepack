@@ -1221,6 +1221,11 @@ hash = "d19f17aae43fc36154e83feeb99be5e3d6ad8ea052b1ad1267deda9cc32a6e51"
 metafile = true
 
 [[files]]
+file = "mods/computer.pw.toml"
+hash = "9f02d9ae704138f85f8cb0108654a468fe5a57c9a4e192817aa57991f57610ad"
+metafile = true
+
+[[files]]
 file = "mods/configured-defaults.pw.toml"
 hash = "e5c61b29a0a409da677fb4d5a1ae7a6660171c3a44830b55681337cc25257b95"
 metafile = true
