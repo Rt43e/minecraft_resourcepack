@@ -1401,6 +1401,11 @@ hash = "f0ec62d0a6d88d5ca1e0f5f384b1825d4919c9b25a3f4ae90e8c2d6c27fea78f"
 metafile = true
 
 [[files]]
+file = "mods/dreamdisplays.pw.toml"
+hash = "e1377bf40cebeef9d7f6646345274c906b569c148b6aa14b0f1ee3e4ac7fbc11"
+metafile = true
+
+[[files]]
 file = "mods/dynamicsurroundingsfabric.pw.toml"
 hash = "73f535842cfaf0e161e157a457eb0f4d0e78de18d90ae0927a758df07fa61051"
 metafile = true
@@ -1658,6 +1663,11 @@ metafile = true
 [[files]]
 file = "mods/mafglib.pw.toml"
 hash = "cec49e98a86987a54a93dd26e56ce6dcceead1fa21511c49c698fd335cc9a895"
+metafile = true
+
+[[files]]
+file = "mods/mcef.pw.toml"
+hash = "85ef5e514e3f4ae6eb3930e26cb06881c6104875a7b574c4bdf0acb125c4481e"
 metafile = true
 
 [[files]]
