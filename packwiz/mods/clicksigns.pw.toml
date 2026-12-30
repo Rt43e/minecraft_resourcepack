@@ -1,0 +1,14 @@
+"name" = "Click Signs"
+"filename" = "ClickSigns-2.2+1.21.1-neoforge.jar"
+"side" = "client"
+
+["download"]
+"url" = "https://cdn.modrinth.com/data/xaXWiLzT/versions/y0HnrUQC/ClickSigns-2.2%2B1.21.1-neoforge.jar"
+"hash-format" = "sha512"
+"hash" = "e77fdf3c2c63d4c18f14519f68f950e4a873017bac719166a55cbd400e5956b2dc71e9351dafc56b6ddcb7a105660e0ea1ce6b7123cbb6db42e53e66025119db"
+
+["update"]
+
+["update"."modrinth"]
+"mod-id" = "xaXWiLzT"
+"version" = "y0HnrUQC"

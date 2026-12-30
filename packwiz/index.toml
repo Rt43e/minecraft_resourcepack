@@ -1107,7 +1107,7 @@ metafile = true
 
 [[files]]
 file = "mods/atmospherics-ocean.pw.toml"
-hash = "5ae2fead60bef3345be2af967d135db138150997462a8410882d4bb4d26c0609"
+hash = "760cf6ab954604701fd2cb2b72564083164613b46569eca56ee9bceeeacc0f68"
 metafile = true
 
 [[files]]
@@ -1183,6 +1183,11 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "c0f4e654a650c1791c64441dec87f9f72f12b47ed00548246b42dd3d7dee0fe1"
+metafile = true
+
+[[files]]
+file = "mods/clicksigns.pw.toml"
+hash = "a500027416b1962e0ead1500165ac46d9342f74d6fe050758175fe07fa34257f"
 metafile = true
 
 [[files]]
@@ -1971,8 +1976,8 @@ hash = "5aa842a2926abd06c6a58a61acb275966323065ae6071a1501bafce62e4dec3b"
 metafile = true
 
 [[files]]
-file = "mods/voxy-server-side.pw.toml"
-hash = "7c72687e718aa6d9ebc8479a7d988dfa920843685d4869f741bf5956f8927e6f"
+file = "mods/voxy-server-side-forge-neoforge.pw.toml"
+hash = "bf03d1ca67f9d3a4a553c95b4687070c6fa90238cf7214b2394af1e4d3f526dc"
 metafile = true
 
 [[files]]
