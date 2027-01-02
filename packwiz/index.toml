@@ -1317,7 +1317,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
-hash = "38f167f41cb159f18e152153541ab5a7138ec14f394443efb37c362165b98316"
+hash = "ae5178ca5dd78ec320e73ef4a8ff2b2e3f94362519e96773be83459f5dac16af"
 metafile = true
 
 [[files]]
