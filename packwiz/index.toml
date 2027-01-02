@@ -1071,6 +1071,16 @@ hash = "6bb56426bbd3e6084c59637eefadd8d92752c3e0bebb7ee6664d96c4010b266f"
 metafile = true
 
 [[files]]
+file = "mods/aeronautics-hot-air-fix.pw.toml"
+hash = "0c57dbfcf5c8bc572edf40e5e79c5454a96b398978691820527d6c41e4b7b74a"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-iris-fix.pw.toml"
+hash = "73435db1060b8733f56b5a13a4a1e3cee2bf7196cbf6f12f20e077b4d972018b"
+metafile = true
+
+[[files]]
 file = "mods/aeronautics-propeller-blur.pw.toml"
 hash = "a2a5cfd0ec533b1d9391364eb5c16494d4178aca8d7e263fe82fd044c4acaf87"
 metafile = true
@@ -1543,11 +1553,6 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "e01191b6d8f74dc0a94a058fa1584698ffa0174272dcffdfc5b1dbfb7c4f2497"
-metafile = true
-
-[[files]]
-file = "mods/ggtu.pw.toml"
-hash = "7d20a31f573c609be316e47c37310d95439d0940dcfe60d0ee3a2de5890bc380"
 metafile = true
 
 [[files]]
