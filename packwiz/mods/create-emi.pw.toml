@@ -1,0 +1,14 @@
+"name" = "Create EMI"
+"filename" = "createemi-1.21.1-1.0.1.jar"
+"side" = "client"
+
+["download"]
+"hash-format" = "sha1"
+"hash" = "1188b2a90504412b974b17d498547d20f756a646"
+"mode" = "metadata:curseforge"
+
+["update"]
+
+["update"."curseforge"]
+"file-id" = 10172587
+"project-id" = 1861246

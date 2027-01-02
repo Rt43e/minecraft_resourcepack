@@ -1,12 +1,14 @@
-name = "Ecliptic Seasons"
-filename = "EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
-side = "client"
+"name" = "Ecliptic Seasons"
+"filename" = "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar"
+"side" = "client"
 
-[download]
-url = "https://cdn.modrinth.com/data/ofdM7yJE/versions/ReqQpW6c/EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
-hash-format = "sha512"
-hash = "b9773b6c3152babcf46735f1fc7ceeb4efd4adfc2c15df348a3da57322d317765be4c44bdccb5bbb7430665496f3af87162a1e704d4eadbf61f580091aea0f30"
+["download"]
+"url" = "https://cdn.modrinth.com/data/ofdM7yJE/versions/YFkzvC50/EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar"
+"hash-format" = "sha512"
+"hash" = "be2316b4df048d18c4677691e15707bc92bada58c1a305477a571a8fc7ddade8f3afd99888efab5a7916d2aa6bf6aed898a17dac7c843ff98678ef9a1298147a"
 
-[update.modrinth]
-mod-id = "ofdM7yJE"
-version = "ReqQpW6c"
+["update"]
+
+["update"."modrinth"]
+"mod-id" = "ofdM7yJE"
+"version" = "YFkzvC50"
