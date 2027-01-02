@@ -1366,8 +1366,8 @@ hash = "fbd1da0b791a36b18bbdf91f90f680104148b53e4fa6ef46171444a7b738d70d"
 metafile = true
 
 [[files]]
-file = "mods/create-steam-n-rails-1.21.1.pw.toml"
-hash = "4707dd127ac0bfe86b22e83ccbf3b6258616d6a482d8043c3149962daf6603c9"
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "435fd95c286e2d7b7b03649dfe4b3934acd415b87e61de339e36cb3a9175f75e"
 metafile = true
 
 [[files]]
