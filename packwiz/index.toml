@@ -1151,6 +1151,16 @@ hash = "78e913639e23c6a6c04c7eaf08ac7110f306290eb572e93f4d86e16d2fa0b1f7"
 metafile = true
 
 [[files]]
+file = "mods/brassos-audio.pw.toml"
+hash = "a6368672e2cbb1a06e9a459c212b39ce03c39c7c9028bf17dc56437d93dc166c"
+metafile = true
+
+[[files]]
+file = "mods/brassos-radio.pw.toml"
+hash = "63f5dfea4c9f4523ea528a78866723ca252aae82e4c08634326e019158a29285"
+metafile = true
+
+[[files]]
 file = "mods/breath.pw.toml"
 hash = "794c88bf7d2825837b4062a55f7563f4b8904cd86875582f1e4b74e82efd0c42"
 metafile = true
@@ -1222,7 +1232,7 @@ metafile = true
 
 [[files]]
 file = "mods/computer.pw.toml"
-hash = "9f02d9ae704138f85f8cb0108654a468fe5a57c9a4e192817aa57991f57610ad"
+hash = "d077f45f61941c1376835b6ebbcf9e62340ac2fefa6ef1760b2378771309cff9"
 metafile = true
 
 [[files]]
